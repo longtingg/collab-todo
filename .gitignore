@@ -1,0 +1,7 @@
+node_modules/
+npm-debug.log
+client/build/
+.vscode/
+.DS_Store
+Thumbs.db
+.wrangler/
